@@ -46,9 +46,9 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **1** | **好景商业中心**（好景商業中心 · Ho King Commercial Centre） | 油尖旺区 | `45,395` | [查看好景商业中心档案](https://www.86hc.com/building/ho-king-commercial-centre) |
 | **2** | **新文华中心**（新文華中心 · New Mandarin Plaza） | 油尖旺区 | `41,669` | [查看新文华中心档案](https://www.86hc.com/building/new-mandarin-plaza) |
-| **3** | **百利商业中心**（百利商業中心 · Beverley Commercial Centre） | 油尖旺区 | `39,580` | [查看百利商业中心档案](https://www.86hc.com/building/beverley-commercial-centre) |
-| **4** | **威达商业大厦**（威達商業大廈 · Witty Commercial Building） | 油尖旺区 | `38,096` | [查看威达商业大厦档案](https://www.86hc.com/building/witty-commercial-building) |
-| **5** | **信和中心**（信和中心 · Sino Centre） | 油尖旺区 | `32,140` | [查看信和中心档案](https://www.86hc.com/building/sino-centre) |
+| **3** | **云之端**（雲之端 · The Cloud） | 油尖旺区 | `20,816` | [查看云之端档案](https://www.86hc.com/building/the-cloud) |
+| **4** | **华比银行大厦**（華比銀行大廈 · Belgian Bank Building） | 油尖旺区 | `19,966` | [查看华比银行大厦档案](https://www.86hc.com/building/belgian-bank-building) |
+| **5** | **有利中心**（有利中心 · Yau Lee Centre） | 观塘区 | `19,162` | [查看有利中心档案](https://www.86hc.com/building/yau-lee-centre) |
 
 ---
 
