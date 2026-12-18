@@ -1,3 +1,5 @@
+**English** | [简体中文](./README.zh-CN.md)
+
 # Hong Kong Corporate Registry, Statutory Compliance & Macro Census Open Datasets (`CSV` & `JSON`)
 ### 香港公司註冊處宏觀年鑑、甲級商廈密度、32 家法定監管牌照與銀行清算結構化開源數據集
 
