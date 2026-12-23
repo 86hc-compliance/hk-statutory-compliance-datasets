@@ -1,0 +1,421 @@
+{
+  "profile": "tabular-data-package",
+  "name": "hk-statutory-compliance-datasets",
+  "title": "Hong Kong Corporate Registry, Statutory Compliance & Macro Census Open Datasets (1960–2026)",
+  "description": "Machine-readable CSV and JSON reference and macro-statistical datasets for Hong Kong corporate compliance (Companies Ordinance Cap. 622), Business Registration (Cap. 310), 67-year annual incorporation & survival census (1960–2026), commercial building corporate density, 32 statutory regulatory licensing registries, HKEX listed issuers summary, and licensed bank clearing/SWIFT codes.",
+  "version": "1.1.2",
+  "homepage": "https://www.86hc.com/en/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/86hc-compliance/hk-statutory-compliance-datasets"
+  },
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "snapshot_date": "2026-10-28",
+  "reference_dictionaries_snapshot_date": "2026-10-18",
+  "temporal_coverage": "1960-01-01/2026-10-28",
+  "partial_years": [
+    2026
+  ],
+  "comparability_notice": "In hk-corporate-incorporation-yearly-1960-2026, rows for 1960–2025 cover full calendar years (period_type = full_year). The 2026 row (193,619 incorporations) is a year-to-date snapshot covering 2026-01-01 through 2026-10-28 (period_type = ytd) and must not be directly compared with prior full calendar years. A full-year 1960–2026 release is planned after 2026 closes.",
+  "contributors": [
+    {
+      "title": "HC BUSINESS LIMITED (86HC / 86hc.com)",
+      "role": "publisher",
+      "path": "https://www.86hc.com/en/",
+      "tcsp_licence": "TC006431",
+      "brn": "66820292"
+    }
+  ],
+  "keywords": [
+    "hong-kong",
+    "companies-registry",
+    "kyb",
+    "aml",
+    "cap-622",
+    "brn",
+    "ubi",
+    "open-data"
+  ],
+  "resources": [
+    {
+      "name": "hk-corporate-incorporation-yearly-1960-2026",
+      "title": "Hong Kong Annual Corporate Incorporation & Survival Rate Macro Statistics (1960–2026)",
+      "description": "67-year macro time series of incorporations and survival status. Rows 1960–2025 are full calendar years (period_type=full_year); 2026 is YTD through 2026-10-28 (period_type=ytd).",
+      "path": "datasets/hk-corporate-incorporation-yearly-1960-2026.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "row_count": 67,
+      "schema": {
+        "fields": [
+          {
+            "name": "incorporation_year",
+            "description": "Calendar year of company incorporation."
+          },
+          {
+            "name": "total_incorporated",
+            "description": "Total Hong Kong companies incorporated in the period (full year for 1960–2025; YTD through 2026-10-28 for 2026)."
+          },
+          {
+            "name": "live_active_count",
+            "description": "Entities from this cohort still live/registered as of snapshot_date."
+          },
+          {
+            "name": "dissolved_or_inactive_count",
+            "description": "Entities from this cohort dissolved or deregistered as of snapshot_date."
+          },
+          {
+            "name": "active_retention_rate_pct",
+            "description": "Percentage of cohort still live/registered as of snapshot_date."
+          },
+          {
+            "name": "archive_url_en"
+          },
+          {
+            "name": "archive_url_tc"
+          },
+          {
+            "name": "archive_url_sc"
+          },
+          {
+            "name": "period_type",
+            "description": "Period completeness flag: full_year (1960–2025) or ytd (2026 through 2026-10-28)."
+          },
+          {
+            "name": "snapshot_date",
+            "description": "ISO-8601 date (YYYY-MM-DD) when this snapshot was compiled."
+          }
+        ]
+      },
+      "temporal_coverage": "1960-01-01/2026-10-28",
+      "partial_years": [
+        2026
+      ]
+    },
+    {
+      "name": "hk-corporate-incorporation-yearly-1960-2026-json",
+      "title": "Hong Kong Annual Corporate Incorporation & Survival Rate Macro Statistics (1960–2026) (JSON)",
+      "description": "67-year macro time series of incorporations and survival status. Rows 1960–2025 are full calendar years (period_type=full_year); 2026 is YTD through 2026-10-28 (period_type=ytd).",
+      "path": "datasets/hk-corporate-incorporation-yearly-1960-2026.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "data_key": "data",
+      "temporal_coverage": "1960-01-01/2026-10-28",
+      "partial_years": [
+        2026
+      ]
+    },
+    {
+      "name": "hk-commercial-buildings-corporate-density-top50",
+      "title": "Top 50 Hong Kong Commercial Buildings by Registered Corporate Density",
+      "description": "Top 50 commercial buildings ranked by registered corporate entity count as of snapshot_date.",
+      "path": "datasets/hk-commercial-buildings-corporate-density-top50.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "row_count": 50,
+      "schema": {
+        "fields": [
+          {
+            "name": "building_slug"
+          },
+          {
+            "name": "name_en"
+          },
+          {
+            "name": "name_zh_hant"
+          },
+          {
+            "name": "name_zh_hans"
+          },
+          {
+            "name": "district_en"
+          },
+          {
+            "name": "district_zh_hant"
+          },
+          {
+            "name": "district_zh_hans"
+          },
+          {
+            "name": "registered_entities_count"
+          },
+          {
+            "name": "rank"
+          },
+          {
+            "name": "directory_url_sc"
+          },
+          {
+            "name": "directory_url_tc"
+          },
+          {
+            "name": "directory_url_en"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hk-commercial-buildings-corporate-density-top50-json",
+      "title": "Top 50 Hong Kong Commercial Buildings by Registered Corporate Density (JSON)",
+      "description": "Top 50 commercial buildings ranked by registered corporate entity count as of snapshot_date.",
+      "path": "datasets/hk-commercial-buildings-corporate-density-top50.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "data_key": "data"
+    },
+    {
+      "name": "hk-statutory-regulatory-license-census",
+      "title": "Hong Kong Statutory Regulatory Authorities Licensed Entities Census",
+      "description": "Cross-sectional census of licensed entities across 32 Hong Kong statutory regulatory registries as of snapshot_date.",
+      "path": "datasets/hk-statutory-regulatory-license-census.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "row_count": 32,
+      "schema": {
+        "fields": [
+          {
+            "name": "canonical_slug"
+          },
+          {
+            "name": "regulator_name"
+          },
+          {
+            "name": "licensed_records_count"
+          },
+          {
+            "name": "registry_url_sc"
+          },
+          {
+            "name": "registry_url_tc"
+          },
+          {
+            "name": "registry_url_en"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hk-statutory-regulatory-license-census-json",
+      "title": "Hong Kong Statutory Regulatory Authorities Licensed Entities Census (JSON)",
+      "description": "Cross-sectional census of licensed entities across 32 Hong Kong statutory regulatory registries as of snapshot_date.",
+      "path": "datasets/hk-statutory-regulatory-license-census.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "data_key": "data"
+    },
+    {
+      "name": "hk-listed-companies-board-summary",
+      "title": "Hong Kong Stock Exchange (HKEX) Active Listed Issuers Macro Breakdown",
+      "description": "Active HKEX listed issuers summary across Main Board and GEM as of snapshot_date.",
+      "path": "datasets/hk-listed-companies-board-summary.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "row_count": 2,
+      "schema": {
+        "fields": [
+          {
+            "name": "board"
+          },
+          {
+            "name": "total_issuers"
+          },
+          {
+            "name": "stock_connect_eligible"
+          },
+          {
+            "name": "hang_seng_index_constituents"
+          },
+          {
+            "name": "directory_url_sc"
+          },
+          {
+            "name": "directory_url_tc"
+          },
+          {
+            "name": "directory_url_en"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hk-listed-companies-board-summary-json",
+      "title": "Hong Kong Stock Exchange (HKEX) Active Listed Issuers Macro Breakdown (JSON)",
+      "description": "Active HKEX listed issuers summary across Main Board and GEM as of snapshot_date.",
+      "path": "datasets/hk-listed-companies-board-summary.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-28",
+      "data_key": "data"
+    },
+    {
+      "name": "hk-bank-clearing-swift-codes",
+      "title": "Hong Kong Licensed Banks Clearing Codes & SWIFT BIC Directory",
+      "description": "Reference dictionary of Hong Kong licensed banks 3-digit HKICL clearing codes and SWIFT BICs.",
+      "path": "datasets/hk-bank-clearing-swift-codes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-18",
+      "row_count": 12,
+      "schema": {
+        "fields": [
+          {
+            "name": "clearing_code"
+          },
+          {
+            "name": "swift_bic"
+          },
+          {
+            "name": "short_name"
+          },
+          {
+            "name": "name_zh_hans"
+          },
+          {
+            "name": "name_zh_hant"
+          },
+          {
+            "name": "name_en"
+          },
+          {
+            "name": "category"
+          },
+          {
+            "name": "onboarding_portal_url"
+          },
+          {
+            "name": "guide_url"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hk-bank-clearing-swift-codes-json",
+      "title": "Hong Kong Licensed Banks Clearing Codes & SWIFT BIC Directory (JSON)",
+      "description": "Reference dictionary of Hong Kong licensed banks 3-digit HKICL clearing codes and SWIFT BICs.",
+      "path": "datasets/hk-bank-clearing-swift-codes.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-18",
+      "data_key": "banks"
+    },
+    {
+      "name": "hk-cr-statutory-forms",
+      "title": "Hong Kong Companies Registry (CR) Statutory Filing Forms Dictionary (Cap. 622)",
+      "description": "Reference dictionary of core Companies Ordinance (Cap. 622) statutory filing forms and deadlines.",
+      "path": "datasets/hk-cr-statutory-forms.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-18",
+      "row_count": 9,
+      "schema": {
+        "fields": [
+          {
+            "name": "form_code"
+          },
+          {
+            "name": "name_zh_hans"
+          },
+          {
+            "name": "name_zh_hant"
+          },
+          {
+            "name": "name_en"
+          },
+          {
+            "name": "cap622_section"
+          },
+          {
+            "name": "filing_deadline"
+          },
+          {
+            "name": "service_url"
+          },
+          {
+            "name": "sample_url"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hk-cr-statutory-forms-json",
+      "title": "Hong Kong Companies Registry (CR) Statutory Filing Forms Dictionary (Cap. 622) (JSON)",
+      "description": "Reference dictionary of core Companies Ordinance (Cap. 622) statutory filing forms and deadlines.",
+      "path": "datasets/hk-cr-statutory-forms.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-18",
+      "data_key": "forms"
+    },
+    {
+      "name": "hk-regulatory-authorities",
+      "title": "Hong Kong Statutory Regulatory Authorities & Public Licence Registries",
+      "description": "Reference dictionary of Hong Kong statutory licensing authorities and governing ordinances.",
+      "path": "datasets/hk-regulatory-authorities.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-18",
+      "row_count": 12,
+      "schema": {
+        "fields": [
+          {
+            "name": "slug"
+          },
+          {
+            "name": "name_zh_hant"
+          },
+          {
+            "name": "name_en"
+          },
+          {
+            "name": "ordinance"
+          },
+          {
+            "name": "directory_url_tc"
+          },
+          {
+            "name": "directory_url_sc"
+          },
+          {
+            "name": "directory_url_en"
+          }
+        ]
+      }
+    },
+    {
+      "name": "hk-regulatory-authorities-json",
+      "title": "Hong Kong Statutory Regulatory Authorities & Public Licence Registries (JSON)",
+      "description": "Reference dictionary of Hong Kong statutory licensing authorities and governing ordinances.",
+      "path": "datasets/hk-regulatory-authorities.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "snapshot_date": "2026-10-18",
+      "data_key": "registries"
+    }
+  ]
+}

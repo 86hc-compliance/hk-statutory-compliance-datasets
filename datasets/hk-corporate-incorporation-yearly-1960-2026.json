@@ -6,6 +6,12 @@
     "source_platform": "https://www.86hc.com",
     "license": "CC-BY-4.0",
     "last_updated": "2026-10-28",
+    "snapshot_date": "2026-10-28",
+    "temporal_coverage": "1960-01-01 to 2026-10-28",
+    "partial_years": [
+      2026
+    ],
+    "coverage_note": "Rows for 1960–2025 cover full calendar years. The 2026 row is year-to-date (YTD) through the snapshot_date (2026-10-28) and should not be directly compared with prior full calendar years.",
     "dataset": "Hong Kong Annual Corporate Incorporation & Survival Rate Macro Statistics (1960–2026)",
     "canonical_directory_en": "https://www.86hc.com/en/archive",
     "canonical_directory_tc": "https://www.86hc.com/tc/archive",
@@ -20,7 +26,9 @@
       "active_retention_rate_pct": 99.92,
       "archive_url_en": "https://www.86hc.com/en/archive/2026",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2026",
-      "archive_url_sc": "https://www.86hc.com/archive/2026"
+      "archive_url_sc": "https://www.86hc.com/archive/2026",
+      "period_type": "ytd",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2025,
@@ -30,7 +38,9 @@
       "active_retention_rate_pct": 98.81,
       "archive_url_en": "https://www.86hc.com/en/archive/2025",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2025",
-      "archive_url_sc": "https://www.86hc.com/archive/2025"
+      "archive_url_sc": "https://www.86hc.com/archive/2025",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2024,
@@ -40,7 +50,9 @@
       "active_retention_rate_pct": 92.06,
       "archive_url_en": "https://www.86hc.com/en/archive/2024",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2024",
-      "archive_url_sc": "https://www.86hc.com/archive/2024"
+      "archive_url_sc": "https://www.86hc.com/archive/2024",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2023,
@@ -50,7 +62,9 @@
       "active_retention_rate_pct": 81.02,
       "archive_url_en": "https://www.86hc.com/en/archive/2023",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2023",
-      "archive_url_sc": "https://www.86hc.com/archive/2023"
+      "archive_url_sc": "https://www.86hc.com/archive/2023",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2022,
@@ -60,7 +74,9 @@
       "active_retention_rate_pct": 69.07,
       "archive_url_en": "https://www.86hc.com/en/archive/2022",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2022",
-      "archive_url_sc": "https://www.86hc.com/archive/2022"
+      "archive_url_sc": "https://www.86hc.com/archive/2022",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2021,
@@ -70,7 +86,9 @@
       "active_retention_rate_pct": 63.05,
       "archive_url_en": "https://www.86hc.com/en/archive/2021",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2021",
-      "archive_url_sc": "https://www.86hc.com/archive/2021"
+      "archive_url_sc": "https://www.86hc.com/archive/2021",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2020,
@@ -80,7 +98,9 @@
       "active_retention_rate_pct": 58.72,
       "archive_url_en": "https://www.86hc.com/en/archive/2020",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2020",
-      "archive_url_sc": "https://www.86hc.com/archive/2020"
+      "archive_url_sc": "https://www.86hc.com/archive/2020",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2019,
@@ -90,7 +110,9 @@
       "active_retention_rate_pct": 66.71,
       "archive_url_en": "https://www.86hc.com/en/archive/2019",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2019",
-      "archive_url_sc": "https://www.86hc.com/archive/2019"
+      "archive_url_sc": "https://www.86hc.com/archive/2019",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2018,
@@ -100,7 +122,9 @@
       "active_retention_rate_pct": 50.8,
       "archive_url_en": "https://www.86hc.com/en/archive/2018",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2018",
-      "archive_url_sc": "https://www.86hc.com/archive/2018"
+      "archive_url_sc": "https://www.86hc.com/archive/2018",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2017,
@@ -110,7 +134,9 @@
       "active_retention_rate_pct": 46.17,
       "archive_url_en": "https://www.86hc.com/en/archive/2017",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2017",
-      "archive_url_sc": "https://www.86hc.com/archive/2017"
+      "archive_url_sc": "https://www.86hc.com/archive/2017",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2016,
@@ -120,7 +146,9 @@
       "active_retention_rate_pct": 37.68,
       "archive_url_en": "https://www.86hc.com/en/archive/2016",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2016",
-      "archive_url_sc": "https://www.86hc.com/archive/2016"
+      "archive_url_sc": "https://www.86hc.com/archive/2016",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2015,
@@ -130,7 +158,9 @@
       "active_retention_rate_pct": 40.94,
       "archive_url_en": "https://www.86hc.com/en/archive/2015",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2015",
-      "archive_url_sc": "https://www.86hc.com/archive/2015"
+      "archive_url_sc": "https://www.86hc.com/archive/2015",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2014,
@@ -140,7 +170,9 @@
       "active_retention_rate_pct": 31.49,
       "archive_url_en": "https://www.86hc.com/en/archive/2014",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2014",
-      "archive_url_sc": "https://www.86hc.com/archive/2014"
+      "archive_url_sc": "https://www.86hc.com/archive/2014",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2013,
@@ -150,7 +182,9 @@
       "active_retention_rate_pct": 30.47,
       "archive_url_en": "https://www.86hc.com/en/archive/2013",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2013",
-      "archive_url_sc": "https://www.86hc.com/archive/2013"
+      "archive_url_sc": "https://www.86hc.com/archive/2013",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2012,
@@ -160,7 +194,9 @@
       "active_retention_rate_pct": 31.72,
       "archive_url_en": "https://www.86hc.com/en/archive/2012",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2012",
-      "archive_url_sc": "https://www.86hc.com/archive/2012"
+      "archive_url_sc": "https://www.86hc.com/archive/2012",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2011,
@@ -170,7 +206,9 @@
       "active_retention_rate_pct": 30.21,
       "archive_url_en": "https://www.86hc.com/en/archive/2011",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2011",
-      "archive_url_sc": "https://www.86hc.com/archive/2011"
+      "archive_url_sc": "https://www.86hc.com/archive/2011",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2010,
@@ -180,7 +218,9 @@
       "active_retention_rate_pct": 30.64,
       "archive_url_en": "https://www.86hc.com/en/archive/2010",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2010",
-      "archive_url_sc": "https://www.86hc.com/archive/2010"
+      "archive_url_sc": "https://www.86hc.com/archive/2010",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2009,
@@ -190,7 +230,9 @@
       "active_retention_rate_pct": 30.33,
       "archive_url_en": "https://www.86hc.com/en/archive/2009",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2009",
-      "archive_url_sc": "https://www.86hc.com/archive/2009"
+      "archive_url_sc": "https://www.86hc.com/archive/2009",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2008,
@@ -200,7 +242,9 @@
       "active_retention_rate_pct": 26.39,
       "archive_url_en": "https://www.86hc.com/en/archive/2008",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2008",
-      "archive_url_sc": "https://www.86hc.com/archive/2008"
+      "archive_url_sc": "https://www.86hc.com/archive/2008",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2007,
@@ -210,7 +254,9 @@
       "active_retention_rate_pct": 28.82,
       "archive_url_en": "https://www.86hc.com/en/archive/2007",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2007",
-      "archive_url_sc": "https://www.86hc.com/archive/2007"
+      "archive_url_sc": "https://www.86hc.com/archive/2007",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2006,
@@ -220,7 +266,9 @@
       "active_retention_rate_pct": 25.45,
       "archive_url_en": "https://www.86hc.com/en/archive/2006",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2006",
-      "archive_url_sc": "https://www.86hc.com/archive/2006"
+      "archive_url_sc": "https://www.86hc.com/archive/2006",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2005,
@@ -230,7 +278,9 @@
       "active_retention_rate_pct": 25.26,
       "archive_url_en": "https://www.86hc.com/en/archive/2005",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2005",
-      "archive_url_sc": "https://www.86hc.com/archive/2005"
+      "archive_url_sc": "https://www.86hc.com/archive/2005",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2004,
@@ -240,7 +290,9 @@
       "active_retention_rate_pct": 25.17,
       "archive_url_en": "https://www.86hc.com/en/archive/2004",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2004",
-      "archive_url_sc": "https://www.86hc.com/archive/2004"
+      "archive_url_sc": "https://www.86hc.com/archive/2004",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2003,
@@ -250,7 +302,9 @@
       "active_retention_rate_pct": 24.88,
       "archive_url_en": "https://www.86hc.com/en/archive/2003",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2003",
-      "archive_url_sc": "https://www.86hc.com/archive/2003"
+      "archive_url_sc": "https://www.86hc.com/archive/2003",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2002,
@@ -260,7 +314,9 @@
       "active_retention_rate_pct": 23.1,
       "archive_url_en": "https://www.86hc.com/en/archive/2002",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2002",
-      "archive_url_sc": "https://www.86hc.com/archive/2002"
+      "archive_url_sc": "https://www.86hc.com/archive/2002",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2001,
@@ -270,7 +326,9 @@
       "active_retention_rate_pct": 22.66,
       "archive_url_en": "https://www.86hc.com/en/archive/2001",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2001",
-      "archive_url_sc": "https://www.86hc.com/archive/2001"
+      "archive_url_sc": "https://www.86hc.com/archive/2001",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 2000,
@@ -280,7 +338,9 @@
       "active_retention_rate_pct": 21.9,
       "archive_url_en": "https://www.86hc.com/en/archive/2000",
       "archive_url_tc": "https://www.86hc.com/tc/archive/2000",
-      "archive_url_sc": "https://www.86hc.com/archive/2000"
+      "archive_url_sc": "https://www.86hc.com/archive/2000",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1999,
@@ -290,7 +350,9 @@
       "active_retention_rate_pct": 22.34,
       "archive_url_en": "https://www.86hc.com/en/archive/1999",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1999",
-      "archive_url_sc": "https://www.86hc.com/archive/1999"
+      "archive_url_sc": "https://www.86hc.com/archive/1999",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1998,
@@ -300,7 +362,9 @@
       "active_retention_rate_pct": 21.32,
       "archive_url_en": "https://www.86hc.com/en/archive/1998",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1998",
-      "archive_url_sc": "https://www.86hc.com/archive/1998"
+      "archive_url_sc": "https://www.86hc.com/archive/1998",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1997,
@@ -310,7 +374,9 @@
       "active_retention_rate_pct": 18.9,
       "archive_url_en": "https://www.86hc.com/en/archive/1997",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1997",
-      "archive_url_sc": "https://www.86hc.com/archive/1997"
+      "archive_url_sc": "https://www.86hc.com/archive/1997",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1996,
@@ -320,7 +386,9 @@
       "active_retention_rate_pct": 18.76,
       "archive_url_en": "https://www.86hc.com/en/archive/1996",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1996",
-      "archive_url_sc": "https://www.86hc.com/archive/1996"
+      "archive_url_sc": "https://www.86hc.com/archive/1996",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1995,
@@ -330,7 +398,9 @@
       "active_retention_rate_pct": 18.22,
       "archive_url_en": "https://www.86hc.com/en/archive/1995",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1995",
-      "archive_url_sc": "https://www.86hc.com/archive/1995"
+      "archive_url_sc": "https://www.86hc.com/archive/1995",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1994,
@@ -340,7 +410,9 @@
       "active_retention_rate_pct": 16.9,
       "archive_url_en": "https://www.86hc.com/en/archive/1994",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1994",
-      "archive_url_sc": "https://www.86hc.com/archive/1994"
+      "archive_url_sc": "https://www.86hc.com/archive/1994",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1993,
@@ -350,7 +422,9 @@
       "active_retention_rate_pct": 15.76,
       "archive_url_en": "https://www.86hc.com/en/archive/1993",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1993",
-      "archive_url_sc": "https://www.86hc.com/archive/1993"
+      "archive_url_sc": "https://www.86hc.com/archive/1993",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1992,
@@ -360,7 +434,9 @@
       "active_retention_rate_pct": 15.71,
       "archive_url_en": "https://www.86hc.com/en/archive/1992",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1992",
-      "archive_url_sc": "https://www.86hc.com/archive/1992"
+      "archive_url_sc": "https://www.86hc.com/archive/1992",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1991,
@@ -370,7 +446,9 @@
       "active_retention_rate_pct": 18.34,
       "archive_url_en": "https://www.86hc.com/en/archive/1991",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1991",
-      "archive_url_sc": "https://www.86hc.com/archive/1991"
+      "archive_url_sc": "https://www.86hc.com/archive/1991",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1990,
@@ -380,7 +458,9 @@
       "active_retention_rate_pct": 17.24,
       "archive_url_en": "https://www.86hc.com/en/archive/1990",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1990",
-      "archive_url_sc": "https://www.86hc.com/archive/1990"
+      "archive_url_sc": "https://www.86hc.com/archive/1990",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1989,
@@ -390,7 +470,9 @@
       "active_retention_rate_pct": 17.03,
       "archive_url_en": "https://www.86hc.com/en/archive/1989",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1989",
-      "archive_url_sc": "https://www.86hc.com/archive/1989"
+      "archive_url_sc": "https://www.86hc.com/archive/1989",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1988,
@@ -400,7 +482,9 @@
       "active_retention_rate_pct": 17.43,
       "archive_url_en": "https://www.86hc.com/en/archive/1988",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1988",
-      "archive_url_sc": "https://www.86hc.com/archive/1988"
+      "archive_url_sc": "https://www.86hc.com/archive/1988",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1987,
@@ -410,7 +494,9 @@
       "active_retention_rate_pct": 17.35,
       "archive_url_en": "https://www.86hc.com/en/archive/1987",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1987",
-      "archive_url_sc": "https://www.86hc.com/archive/1987"
+      "archive_url_sc": "https://www.86hc.com/archive/1987",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1986,
@@ -420,7 +506,9 @@
       "active_retention_rate_pct": 18.11,
       "archive_url_en": "https://www.86hc.com/en/archive/1986",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1986",
-      "archive_url_sc": "https://www.86hc.com/archive/1986"
+      "archive_url_sc": "https://www.86hc.com/archive/1986",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1985,
@@ -430,7 +518,9 @@
       "active_retention_rate_pct": 16.8,
       "archive_url_en": "https://www.86hc.com/en/archive/1985",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1985",
-      "archive_url_sc": "https://www.86hc.com/archive/1985"
+      "archive_url_sc": "https://www.86hc.com/archive/1985",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1984,
@@ -440,7 +530,9 @@
       "active_retention_rate_pct": 15.9,
       "archive_url_en": "https://www.86hc.com/en/archive/1984",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1984",
-      "archive_url_sc": "https://www.86hc.com/archive/1984"
+      "archive_url_sc": "https://www.86hc.com/archive/1984",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1983,
@@ -450,7 +542,9 @@
       "active_retention_rate_pct": 15.01,
       "archive_url_en": "https://www.86hc.com/en/archive/1983",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1983",
-      "archive_url_sc": "https://www.86hc.com/archive/1983"
+      "archive_url_sc": "https://www.86hc.com/archive/1983",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1982,
@@ -460,7 +554,9 @@
       "active_retention_rate_pct": 14.65,
       "archive_url_en": "https://www.86hc.com/en/archive/1982",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1982",
-      "archive_url_sc": "https://www.86hc.com/archive/1982"
+      "archive_url_sc": "https://www.86hc.com/archive/1982",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1981,
@@ -470,7 +566,9 @@
       "active_retention_rate_pct": 14.36,
       "archive_url_en": "https://www.86hc.com/en/archive/1981",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1981",
-      "archive_url_sc": "https://www.86hc.com/archive/1981"
+      "archive_url_sc": "https://www.86hc.com/archive/1981",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1980,
@@ -480,7 +578,9 @@
       "active_retention_rate_pct": 15.2,
       "archive_url_en": "https://www.86hc.com/en/archive/1980",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1980",
-      "archive_url_sc": "https://www.86hc.com/archive/1980"
+      "archive_url_sc": "https://www.86hc.com/archive/1980",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1979,
@@ -490,7 +590,9 @@
       "active_retention_rate_pct": 14.82,
       "archive_url_en": "https://www.86hc.com/en/archive/1979",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1979",
-      "archive_url_sc": "https://www.86hc.com/archive/1979"
+      "archive_url_sc": "https://www.86hc.com/archive/1979",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1978,
@@ -500,7 +602,9 @@
       "active_retention_rate_pct": 15.53,
       "archive_url_en": "https://www.86hc.com/en/archive/1978",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1978",
-      "archive_url_sc": "https://www.86hc.com/archive/1978"
+      "archive_url_sc": "https://www.86hc.com/archive/1978",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1977,
@@ -510,7 +614,9 @@
       "active_retention_rate_pct": 15.98,
       "archive_url_en": "https://www.86hc.com/en/archive/1977",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1977",
-      "archive_url_sc": "https://www.86hc.com/archive/1977"
+      "archive_url_sc": "https://www.86hc.com/archive/1977",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1976,
@@ -520,7 +626,9 @@
       "active_retention_rate_pct": 15.18,
       "archive_url_en": "https://www.86hc.com/en/archive/1976",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1976",
-      "archive_url_sc": "https://www.86hc.com/archive/1976"
+      "archive_url_sc": "https://www.86hc.com/archive/1976",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1975,
@@ -530,7 +638,9 @@
       "active_retention_rate_pct": 14.51,
       "archive_url_en": "https://www.86hc.com/en/archive/1975",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1975",
-      "archive_url_sc": "https://www.86hc.com/archive/1975"
+      "archive_url_sc": "https://www.86hc.com/archive/1975",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1974,
@@ -540,7 +650,9 @@
       "active_retention_rate_pct": 13.45,
       "archive_url_en": "https://www.86hc.com/en/archive/1974",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1974",
-      "archive_url_sc": "https://www.86hc.com/archive/1974"
+      "archive_url_sc": "https://www.86hc.com/archive/1974",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1973,
@@ -550,7 +662,9 @@
       "active_retention_rate_pct": 15.67,
       "archive_url_en": "https://www.86hc.com/en/archive/1973",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1973",
-      "archive_url_sc": "https://www.86hc.com/archive/1973"
+      "archive_url_sc": "https://www.86hc.com/archive/1973",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1972,
@@ -560,7 +674,9 @@
       "active_retention_rate_pct": 19.91,
       "archive_url_en": "https://www.86hc.com/en/archive/1972",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1972",
-      "archive_url_sc": "https://www.86hc.com/archive/1972"
+      "archive_url_sc": "https://www.86hc.com/archive/1972",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1971,
@@ -570,7 +686,9 @@
       "active_retention_rate_pct": 18.65,
       "archive_url_en": "https://www.86hc.com/en/archive/1971",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1971",
-      "archive_url_sc": "https://www.86hc.com/archive/1971"
+      "archive_url_sc": "https://www.86hc.com/archive/1971",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1970,
@@ -580,7 +698,9 @@
       "active_retention_rate_pct": 16.58,
       "archive_url_en": "https://www.86hc.com/en/archive/1970",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1970",
-      "archive_url_sc": "https://www.86hc.com/archive/1970"
+      "archive_url_sc": "https://www.86hc.com/archive/1970",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1969,
@@ -590,7 +710,9 @@
       "active_retention_rate_pct": 16.25,
       "archive_url_en": "https://www.86hc.com/en/archive/1969",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1969",
-      "archive_url_sc": "https://www.86hc.com/archive/1969"
+      "archive_url_sc": "https://www.86hc.com/archive/1969",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1968,
@@ -600,7 +722,9 @@
       "active_retention_rate_pct": 15.7,
       "archive_url_en": "https://www.86hc.com/en/archive/1968",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1968",
-      "archive_url_sc": "https://www.86hc.com/archive/1968"
+      "archive_url_sc": "https://www.86hc.com/archive/1968",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1967,
@@ -610,7 +734,9 @@
       "active_retention_rate_pct": 17.07,
       "archive_url_en": "https://www.86hc.com/en/archive/1967",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1967",
-      "archive_url_sc": "https://www.86hc.com/archive/1967"
+      "archive_url_sc": "https://www.86hc.com/archive/1967",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1966,
@@ -620,7 +746,9 @@
       "active_retention_rate_pct": 17.82,
       "archive_url_en": "https://www.86hc.com/en/archive/1966",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1966",
-      "archive_url_sc": "https://www.86hc.com/archive/1966"
+      "archive_url_sc": "https://www.86hc.com/archive/1966",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1965,
@@ -630,7 +758,9 @@
       "active_retention_rate_pct": 18.27,
       "archive_url_en": "https://www.86hc.com/en/archive/1965",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1965",
-      "archive_url_sc": "https://www.86hc.com/archive/1965"
+      "archive_url_sc": "https://www.86hc.com/archive/1965",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1964,
@@ -640,7 +770,9 @@
       "active_retention_rate_pct": 19.06,
       "archive_url_en": "https://www.86hc.com/en/archive/1964",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1964",
-      "archive_url_sc": "https://www.86hc.com/archive/1964"
+      "archive_url_sc": "https://www.86hc.com/archive/1964",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1963,
@@ -650,7 +782,9 @@
       "active_retention_rate_pct": 18.15,
       "archive_url_en": "https://www.86hc.com/en/archive/1963",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1963",
-      "archive_url_sc": "https://www.86hc.com/archive/1963"
+      "archive_url_sc": "https://www.86hc.com/archive/1963",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1962,
@@ -660,7 +794,9 @@
       "active_retention_rate_pct": 21.48,
       "archive_url_en": "https://www.86hc.com/en/archive/1962",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1962",
-      "archive_url_sc": "https://www.86hc.com/archive/1962"
+      "archive_url_sc": "https://www.86hc.com/archive/1962",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1961,
@@ -670,7 +806,9 @@
       "active_retention_rate_pct": 16.01,
       "archive_url_en": "https://www.86hc.com/en/archive/1961",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1961",
-      "archive_url_sc": "https://www.86hc.com/archive/1961"
+      "archive_url_sc": "https://www.86hc.com/archive/1961",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     },
     {
       "incorporation_year": 1960,
@@ -680,7 +818,9 @@
       "active_retention_rate_pct": 18.32,
       "archive_url_en": "https://www.86hc.com/en/archive/1960",
       "archive_url_tc": "https://www.86hc.com/tc/archive/1960",
-      "archive_url_sc": "https://www.86hc.com/archive/1960"
+      "archive_url_sc": "https://www.86hc.com/archive/1960",
+      "period_type": "full_year",
+      "snapshot_date": "2026-10-28"
     }
   ]
 }

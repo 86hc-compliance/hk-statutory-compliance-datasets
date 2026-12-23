@@ -2,7 +2,7 @@
   "title": "Hong Kong Corporate Registry, Statutory Compliance & Macro Census Open Datasets (1960–2026)",
   "upload_type": "dataset",
   "publication_date": "2026-10-28",
-  "description": "Curated machine-readable CSV and JSON reference and macro-statistical datasets for Hong Kong corporate compliance (Companies Ordinance Cap. 622), Business Registration (Cap. 310), 67-year annual incorporation & survival census (1960-2026), Grade-A commercial building corporate density, 32 statutory regulatory licensing registries, HKEX listed issuers summary, and licensed bank clearing/SWIFT codes. Compiled by HC BUSINESS LIMITED (86hc.com, TCSP Licence No. TC006431).",
+  "description": "Curated machine-readable CSV and JSON reference and macro-statistical datasets for Hong Kong corporate compliance (Companies Ordinance Cap. 622), Business Registration (Cap. 310), 67-year annual incorporation & survival census (1960-2026), Grade-A commercial building corporate density, 32 statutory regulatory licensing registries, HKEX listed issuers summary, and licensed bank clearing/SWIFT codes. Compiled by HC BUSINESS LIMITED (86hc.com, TCSP Licence No. TC006431). Snapshot dates: macro census datasets as of 2026-10-28 (2026 incorporation figures are year-to-date through 2026-10-28 and must not be directly compared with prior full calendar years 1960–2025); reference dictionaries as of 2026-10-18.",
   "creators": [
     {
       "name": "HC BUSINESS LIMITED (86hc.com)",
@@ -70,5 +70,6 @@
       "resource_type": "software",
       "scheme": "url"
     }
-  ]
+  ],
+  "notes": "Reproducibility & comparability note: All four macro census tables reflect a point-in-time snapshot taken on 2026-10-28 (last_updated / snapshot_date). In hk-corporate-incorporation-yearly-1960-2026, rows 1960–2025 represent full calendar years (period_type=full_year), whereas the 2026 row is year-to-date through 2026-10-28 (period_type=ytd) and is not directly comparable with full calendar years. The three reference dictionary tables (bank clearing/SWIFT codes, Companies Registry statutory forms, and statutory regulatory authorities) carry snapshot_date=2026-10-18. A full-year 1960–2026 release is planned after 2026 closes."
 }

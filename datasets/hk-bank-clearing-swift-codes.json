@@ -9,6 +9,7 @@
   },
   "regulatory_authority": "Hong Kong Monetary Authority (HKMA) & Hong Kong Interbank Clearing Limited (HKICL)",
   "updated_at": "2026-10-18",
+  "snapshot_date": "2026-10-18",
   "banks": [
     {
       "clearing_code": "004",

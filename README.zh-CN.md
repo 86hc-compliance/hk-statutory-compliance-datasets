@@ -13,11 +13,23 @@
 
 ---
 
+## 快照日期与可比性说明
+
+- **快照日期**（已在全部 JSON 元数据与根目录 [`datapackage.json`](./datapackage.json) 清单中显式标注）：
+  - **4 张宏观统计表**（`hk-corporate-incorporation-yearly-1960-2026`、`hk-commercial-buildings-corporate-density-top50`、`hk-statutory-regulatory-license-census`、`hk-listed-companies-board-summary`）：**`snapshot_date = 2026-10-28`**
+  - **3 张参考字典表**（`hk-bank-clearing-swift-codes`、`hk-cr-statutory-forms`、`hk-regulatory-authorities`）：**`snapshot_date = 2026-10-18`**
+- **2026 年年初至今（YTD）数据可比性提示**：
+  - 在 `hk-corporate-incorporation-yearly-1960-2026` 中，**`1960–2025` 年**为完整自然年数据（`period_type = full_year`）。
+  - **`2026` 年行（`193,619` 宗）为截至 `2026-10-28` 的年初至今快照（`period_type = ytd`）**，**不可与 `1960–2025` 完整自然年直接同比**。
+  - 为确保已签发 DOI 存档可复现，本期保持 `2026-10-28` 快照数值不变；计划于 2026 全年结束后发布完整 `1960–2026` 全年版本。
+
+---
+
 ## 数据集清单（7 张核心数据表 · 14 份 CSV / JSON 文件）
 
 | 数据文件（`CSV` / `JSON`） | 统计范围与业务含义 | 核心字段 | 官网实时名录与深度解读（简体中文） |
 | :--- | :--- | :--- | :--- |
-| **`hk-corporate-incorporation-yearly-1960-2026`** | 1960–2026 年共 67 年香港公司历年成立宗数、仍注册存续数与存续率时间序列 | `incorporation_year`, `total_incorporated`, `live_active_count`, `dissolved_or_inactive_count`, `active_retention_rate_pct` | [历年香港法团档案](https://www.86hc.com/archive) · [2026 Q3 香港企业生态白皮书](https://www.86hc.com/insights/hk-corporate-ecosystem-2026-q3-whitepaper) |
+| **`hk-corporate-incorporation-yearly-1960-2026`** | 1960–2026 年共 67 年香港公司历年成立宗数、仍注册存续数与存续率时间序列（`1960–2025` 完整年；`2026` 截至 `2026-10-28`） | `incorporation_year`, `total_incorporated`, `live_active_count`, `dissolved_or_inactive_count`, `active_retention_rate_pct`, `period_type`, `snapshot_date` | [历年香港法团档案](https://www.86hc.com/archive) · [2026 Q3 香港企业生态白皮书](https://www.86hc.com/insights/hk-corporate-ecosystem-2026-q3-whitepaper) |
 | **`hk-commercial-buildings-corporate-density-top50`** | 全港注册法团密度排名前 50 的商业大厦榜单与地区分布 | `rank`, `building_slug`, `name_en`, `name_zh_hant`, `name_zh_hans`, `district_zh_hans`, `registered_entities_count` | [香港商业大厦名录](https://www.86hc.com/building) · [注册办事处地址密度与银行 KYC 规则解读](https://www.86hc.com/insights/hk-registered-address-bank-kyc-rules) |
 | **`hk-statutory-regulatory-license-census`** | 香港 32 类法定监管机构牌照名录存量普查统计 | `canonical_slug`, `regulator_name`, `licensed_records_count`, `registry_url_sc` | [香港 32 类法定监管名录中心](https://www.86hc.com/regulator) |
 | **`hk-listed-companies-board-summary`** | 香港交易所（HKEX）主板与 GEM 板块存续上市公司汇总（共 2,826 家） | `board`, `total_issuers`, `stock_connect_eligible`, `hang_seng_index_constituents` | [香港上市公司名录](https://www.86hc.com/listed) |
@@ -33,12 +45,14 @@
 
 | 成立年份 | 成立宗数（`NNC1` / `NNC1G`） | 仍注册存续（Live） | 已解散 / 撤销注册 | 存续率 | 年度数据报告 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **2026（YTD）** | `193,619` | `193,465` | `154` | `99.92%` | [2026 年度法团档案](https://www.86hc.com/archive/2026) |
+| **2026（YTD，截至 2026-10-28）** | `193,619` | `193,465` | `154` | `99.92%` | [2026 年度法团档案](https://www.86hc.com/archive/2026) |
 | **2025** | `199,440` | `197,057` | `2,383` | `98.81%` | [2025 年度法团档案](https://www.86hc.com/archive/2025) |
 | **2024** | `147,790` | `136,060` | `11,730` | `92.06%` | [2024 年度法团档案](https://www.86hc.com/archive/2024) |
 | **2023** | `133,843` | `108,440` | `25,403` | `81.02%` | [2023 年度法团档案](https://www.86hc.com/archive/2023) |
 | **2022** | `106,771` | `73,744` | `33,027` | `69.07%` | [2022 年度法团档案](https://www.86hc.com/archive/2022) |
 | **2021** | `112,573` | `70,977` | `41,596` | `63.05%` | [2021 年度法团档案](https://www.86hc.com/archive/2021) |
+
+> **可比性说明：** `2026` 年行仅统计 `2026-01-01` 至 `2026-10-28`（`period_type = ytd`），请勿与 `1960–2025` 完整自然年（`period_type = full_year`）直接同比；近年成立批次的较高存续率亦与距成立时间较短有关。
 
 ### 2. 注册企业密度排名前 5 位香港商业大厦
 

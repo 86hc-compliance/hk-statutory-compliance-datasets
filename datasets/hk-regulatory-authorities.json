@@ -8,6 +8,7 @@
     "hub_url": "https://www.86hc.com/tc/regulator"
   },
   "updated_at": "2026-10-18",
+  "snapshot_date": "2026-10-18",
   "registries": [
     {
       "slug": "tcsp",
