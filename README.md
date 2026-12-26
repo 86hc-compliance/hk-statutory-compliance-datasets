@@ -1,4 +1,4 @@
-**English** | [简体中文](./README.zh-CN.md)
+**English** | [繁體中文](./README.zh-HK.md) | [简体中文](./README.zh-CN.md)
 
 # Hong Kong Corporate Registry, Statutory Compliance & Macro Census Open Datasets (`CSV` & `JSON`)
 ### 香港公司註冊處宏觀年鑑、甲級商廈密度、32 家法定監管牌照與銀行清算結構化開源數據集
@@ -75,14 +75,15 @@ Compiled and maintained by **HC BUSINESS LIMITED / 恒誠商務有限公司 ([86
   - **Streamable HTTP RPC**: `https://www.86hc.com/wp-json/hkquery/v1/mcp/rpc`
 - **Free Online Statutory Utilities**:
   - [Hong Kong Registered Office Address Translator & Verification Tool](https://www.86hc.com/en/address-tool) ([繁體](https://www.86hc.com/tc/address-tool) · [简体](https://www.86hc.com/address-tool))
-  - [Hong Kong Company Name Availability & Cap. 622 Compliance Checker](https://www.86hc.com/en/name-tool) ([繁體](https://www.86hc.com/tc/name-tool) · [简体](https://www.86hc.com/name-tool))
-  - [Statutory Filing Dossier Samples (Form NAR1 / NNC1 / BRC / CI)](https://www.86hc.com/en/samples) ([繁體](https://www.86hc.com/tc/samples) · [简体](https://www.86hc.com/samples))
-
+  
 ---
 
-## 中文数据速查：香港银行代码 / SWIFT 与公司注册处法定表格索引
+## Chinese Quick Reference (繁體中文 / 简体中文)
 
-完整简体中文说明请见 [`README.zh-CN.md`](./README.zh-CN.md)。以下两张参考表均直接整理自本仓库 [`datasets/`](./datasets/) 下的 `CC BY 4.0` 开源文件（`snapshot_date = 2026-10-18`），不涉及任何个人资料。
+- **繁體中文（香港）**：完整說明見 [`README.zh-HK.md`](./README.zh-HK.md)（涵蓋香港公司註冊處法定表格、香港銀行代碼（滙豐、渣打、中銀）、商業登記及周年申報表開源數據集）。
+- **简体中文**：完整说明见 [`README.zh-CN.md`](./README.zh-CN.md)（涵盖香港公司注册处法定表格、香港银行代码（汇丰、渣打、中银）、商业登记及周年申报表开源数据集）。
+
+以下兩張參考表直接整理自本倉庫 [`datasets/`](./datasets/) 下的 `CC BY 4.0` 檔案（`snapshot_date = 2026-10-18`），不涉及任何個人資料。
 
 ### 香港主要持牌银行 3 位清算代码与 SWIFT BIC 对照表（`hk-bank-clearing-swift-codes`）
 
