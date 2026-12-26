@@ -1,4 +1,4 @@
-[English](./README.md) | **简体中文**
+[English](./README.md) | [繁體中文](./README.zh-HK.md) | **简体中文**
 
 # 香港公司注册处宏观统计、商业大厦密度、32 类法定监管牌照与银行清算开源数据集（CSV & JSON）
 
